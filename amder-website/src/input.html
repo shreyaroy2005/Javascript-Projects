@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+    <link rel="stylesheet" href="input.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="max-w-6xl w-full m-auto border ">
+        <header class="w-full py-3 px-1 flex items-center justify-between relative">
+            <div class="flex flex-col items-start cursor-pointer">
+                <h1 class="font-serif text-xl sm:text-2xl md:text-3xl text-[#29300ac6] font-bold ">Amber Smith</h1>
+                <span
+                    class="font-serif text-xs md:text-base text-[#29300ac6] font-medium tracking-normal sm:tracking-wider ">Beauty
+                    . Travel . Lifestyle</span>
+            </div>
+            <ul class="flex gap-3 md:gap-5 menuBar" id="togglerMenu">
+                <li>
+                    <a class="font-serif text-base uppercase font-medium tracking-wide text-[#29300ac6] px-2 py-2 rounded hover:text-white hover:bg-[#29300ac6]" href="#">Home
+                    </a>
+                </li>
+                <li><a class="font-serif text-base uppercase font-medium tracking-wide text-[#29300ac6] px-2 py-2 rounded hover:text-white hover:bg-[#29300ac6]"
+                        href="#">About</a></li>
+                <li><a class="font-serif text-base uppercase font-medium tracking-wide text-[#29300ac6] px-2 py-2 rounded hover:text-white hover:bg-[#29300ac6]"
+                        href="#">shop my insta</a></li>
+                <li><a class="font-serif text-base uppercase font-medium tracking-wide text-[#29300ac6] px-2 py-2 rounded hover:text-white hover:bg-[#29300ac6]"
+                        href="#">contact</a></li>
+            </ul>
+            <div class="flex cursor-pointer items-center sm:hidden" id="togglerIcon">
+                <span class="material-symbols-outlined">
+                    menu
+                </span>
+            </div>
+        </header>
+    </div>
+    <main class="w-full">
+        <div class="mb-10">
+            <div class="hidden sm:block h-[400px] lg:h-[500px] w-full relative bg-center bg-cover ">
+                <img src="../image/image2.jpg" alt="this is my heroImage" class="w-full h-full object-center">
+            </div>
+            <div
+                class="block sm:absolute sm:left-1/2 top-[400px] lg:top-[500px] sm:-translate-x-1/2 w-full md:w-[80%] lg:w-[70%] bg-[#afb885bb] shadow-md  p-8 text-center ">
+                <h2 class='text-xl font-serif mb-2 tracking-widest '>Introduction Goes Hero</h2>
+                <p class='text-gray-700 font-serif text-sm mb-4 '>Lorem ipsum dolor sit, amet consectetur adipisicing
+                    elit. Alias itaque maxime nihil eos? Sed totam ipsum aspernatur doloremque impedit animi ad a
+                    eligendi ea quaerat iusto voluptas omnis, praesentium qui.</p>
+                <button class='bg-[#b53120] px-5 py-2 text-white font-semibold hover:bg-[#490e05] '>READ MORE</button>
+            </div>
+            <div class='max-w-6xl m-auto w-full relative z-10 '>
+                <div class='mt-10 sm:mt-40 flex gap-8 w-full border items-center justify-around flex-wrap '>
+                    <div
+                        class=' h-[160px] bg-cover bg-center flex items-center justify-center relative text-white font-serif text-xl cursor-pointer '>
+                        <img src="../image/postar1.jpg" alt="this is poster One Image" class='w-full h-full' />
+                        <div class='absolute inset-0 bg-black/70 '></div>
+                        <p class='absolute tracking-wide '>Travel</p>
+                    </div>
+                    <div
+                        class='h-[160px] bg-cover bg-center flex items-center justify-center relative text-white font-serif text-xl cursor-pointer '>
+                        <img src="../image/postar2.jpg" alt="this is poster two Image" class='w-full h-full' />
+                        <div class='absolute inset-0 bg-black/70 '></div>
+                        <p class='absolute tracking-wide '>LifeStyle</p>
+                    </div>
+                    <div
+                        class='h-[160px] bg-cover bg-center flex items-center justify-center relative text-white font-serif text-xl cursor-pointer '>
+                        <img src="../image/postar3.jpg" alt="this is poster three Image" class='w-full h-full' />
+                        <div class='absolute inset-0 bg-black/70 '></div>
+                        <p class='absolute tracking-wide '>Home</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="w-full bg-[#c47a30bb] py-10 ">
+            <div class="max-w-6xl w-full m-auto ">
+                <div class="text-center py-2 ">
+                    <h3 class="text-[#455010bb] font-bold font-serif text-lg sm:text-xl md:text-2xl tracking-widest ">
+                        Download My Monthly Planner</h3>
+                    <span class="uppercase text-[#455010bb] font-medium font-serif text-xs sm:text-sm">Sign up to
+                        recieve this printable for free</span>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-2 pt-2 ">
+                        <div class="bg-white text-black px-2 py-1 md:px-3 md:py-2">
+                            <input type="text" class="py-1 outline-none" placeholder="Full Name">
+                        </div>
+                        <div class="bg-white text-black px-2 py-1 md:px-3 md:py-2">
+                            <input type="email" class="py-1 outline-none" placeholder="Email Address">
+                        </div>
+                        <button type="submit"
+                            class="cursor-pointer bg-[#426529bb] px-16 py-2 sm:px-5 sm:py-1.5 md:px-8 md:py-3 text-white font-bold">subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
